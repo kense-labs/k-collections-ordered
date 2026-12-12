@@ -1,0 +1,8 @@
+{
+  "scope": "256 对整数键值，二分定位、覆盖、删除和半开区间查询。",
+  "domain": "枚举上下界 −2 至 5，核对结果顺序、反向区间和原表。",
+  "mutant": [
+    "    if lo > hi { return false; }",
+    "    if lo >= hi { return false; }"
+  ]
+}
