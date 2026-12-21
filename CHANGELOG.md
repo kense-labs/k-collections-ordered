@@ -2,6 +2,15 @@
 
 All notable changes to `k-collections-ordered` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `get`, `contains`, `min_key`, `max_key`, `clear`, and `is_empty` operations to `collections_ordered::Map`.
+- Expanded E2E tests and bounded verification model to cover the new operations.
+
+### Changed
+- Optimized `range_entries` to write directly into `out` without allocating and copying a temporary `Map`.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification

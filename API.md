@@ -3,8 +3,17 @@
 建议导入名为 `collections_ordered`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-range_entries(input, options) -> Result
-ordered_diagnostic(error) -> Diagnostic
+lower(m, key) -> i64
+put(m, key, v) -> bool
+get(m, key, out) -> bool
+contains(m, key) -> bool
+erase(m, key) -> bool
+min_key(m, out) -> bool
+max_key(m, out) -> bool
+clear(m)
+is_empty(m) -> bool
+range_entries(m, lo, hi, out) -> bool
+ordered_diagnostic(lo, hi) -> const u8[:]
 ```
 
 | 契约 | 含义 |
